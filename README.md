@@ -21,7 +21,7 @@ The following repository is an AI completion of a series of fruitful ideas prese
 
 showing the existence of scalar QED in three dimensions. This theory describes superconductivity with thermal fluctuations included: the Landau–Ginzburg functional is integrated over rather than minimized.
 
-This is an ongoing project and will be updated. However, the current documents have passed several audits to vast extents in the proofs of all the Osterwalder Schrader axioms. The Lean formalization library is progressing steadily and will be uploaded soon. It is rooted in literature external to the above line of work. If you find a mistake, please let us know. See also list below for ways to contribute.
+This is an ongoing project and will be updated. However, the current documents have passed several audits to vast extents in the proofs of *all the Osterwalder Schrader axioms*. The Lean formalization library is progressing steadily and will be updated soon. It is rooted in literature external to the above line of work. If you find a mistake, please let us know. See also list below for ways to contribute.
 
 Keywords: Ginzburg–Landau theory, Meissner effect, Anderson–Higgs mechanism, fluctuation-induced first-order transition ([Halperin–Lubensky–Ma 1974](https://doi.org/10.1103/PhysRevLett.32.292)), inverted-XY transition in type-II superconductors ([Dasgupta–Halperin 1981](https://doi.org/10.1103/PhysRevLett.47.1556)).
 
